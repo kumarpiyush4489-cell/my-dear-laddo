@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Dear Laddo ❤️</title>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="A New Year surprise for my love — images, videos and music.">
+</head>
+<body>
+
+  <!-- LOCK SCREEN -->
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-card">
+      <h1>Only for My Love 💖</h1>
+      <p class="small">Enter the secret name to open our memories</p>
+
+      <div class="input-row">
+        <input id="password" type="password" placeholder="Enter secret name" autocomplete="off" />
+        <button id="unlockBtn">Unlock</button>
+      </div>
+
+      <p id="error" class="error"></p>
+      <p class="hint">Tip: nickname or secret word — case sensitive</p>
+    </div>
+  </div>
+
+  <!-- MAIN APP (hidden until unlock) -->
+  <div id="main" class="app" aria-hidden="true" style="display:none;">
+
+    <!-- background music -->
+    <audio id="bgm" loop preload="metadata">
+      <source src="assets/music/song.mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- header -->
+    <header class="site-header">
+      <h1>Happy New Year — My Laddo 🎉❤️</h1>
+      <p class="lead">Every moment with you is my favorite memory ✨</p>
+
+      <!-- play/pause control -->
+      <button id="audioToggle" class="audio-toggle" aria-label="Toggle music">🔊</button>
+    </header>
+
+    <main class="container">
+
+      <!-- IMAGES: letter effect -->
+      <section id="photos">
+        <h2 class="section-title">Our Memories 💌</h2>
+        <div class="image-gallery">
+          <div class="letter" data-poster="assets/images/laddo.1.jpeg">
+            <img src="assets/images/laddo.1.jpeg" alt="photo 1">
+            <img class="rose" src="assets/images/rose.png" alt="rose">
+          </div>
+
+          <div class="letter" data-poster="assets/images/laddo.2.jpeg">
+            <img src="assets/images/laddo.2.jpeg" alt="photo 2">
+            <img class="rose" src="assets/images/rose.png" alt="rose">
+          </div>
+
+          <div class="letter" data-poster="assets/images/laddo.3.jpeg">
+            <img src="assets/images/laddo.3.jpeg" alt="photo 3">
+            <img class="rose" src="assets/images/rose.png" alt="rose">
+          </div>
+
+          <div class="letter" data-poster="assets/images/laddo.4.jpeg">
+            <img src="assets/images/laddo.4.jpeg" alt="photo 4">
+            <img class="rose" src="assets/images/rose.png" alt="rose">
+          </div>
+
+          <div class="letter" data-poster="assets/images/laddo.5.jpeg">
+            <img src="assets/images/laddo.5.jpeg" alt="photo 5">
+            <img class="rose" src="assets/images/rose.png" alt="rose">
+          </div>
+
+          <div class="letter" data-poster="assets/images/laddo.6.jpeg">
+            <img src="assets/images/laddo.6.jpeg" alt="photo 6">
+            <img class="rose" src="assets/images/rose.png" alt="rose">
+          </div>
+        </div>
+      </section>
+
+      <!-- VIDEOS -->
+      <section id="videos">
+        <h2 class="section-title">Our Videos 🎥</h2>
+        <div class="video-gallery">
+          <video controls preload="metadata" poster="assets/images/laddo.1.jpeg" src="assets/video/laddo.7.mp4"></video>
+          <video controls preload="metadata" poster="assets/images/laddo.2.jpeg" src="assets/video/laddo.8.mp4"></video>
+          <video controls preload="metadata" poster="assets/images/laddo.3.jpeg" src="assets/video/laddo.9.mp4"></video>
+          <video controls preload="metadata" poster="assets/images/laddo.4.jpeg" src="assets/video/laddo.10.mp4"></video>
+          <video controls preload="metadata" poster="assets/images/laddo.5.jpeg" src="assets/video/laddo.11.mp4"></video>
+          <video controls preload="metadata" poster="assets/images/laddo.6.jpeg" src="assets/video/laddo.12.mp4"></video>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Image Modal (fullscreen) -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-inner">
+        <button id="modalClose" class="modal-close">✕</button>
+        <img id="modalImg" src="" alt="full image">
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <p>Made with ❤️ — Happy New Year My Dear laddo</p>
+    </footer>
+
+  </div>
+
+  <!-- scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
